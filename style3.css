@@ -1,0 +1,139 @@
+body{
+    background-color: linen;
+    font-family: Arial, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+header{
+    background-color: grey;
+    display: flex;
+    text-transform: capitalize;
+    text-align: center;
+    justify-content: space-evenly;
+    align-items: center;
+}
+H2{
+    text-align:right;
+    font-size: xx-large;
+    color:black
+}
+ul{
+    align-items: center;
+}
+li{
+    list-style: none;
+    margin: 10px;
+    display:inline;
+    justify-items: space-evenly;
+    align-items: center;
+    ; 
+    text-transform: capitalize;
+}
+    a{
+        font-size: larger;
+        align-items: end;
+        color:white;
+    
+    
+    }
+    .hero{
+        width: 100%;
+        height: 100vh;
+        background-image: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80");
+        background-size: cover;
+        margin: 0;
+        background-position: center;
+        justify-content: center;
+        align-items: center;
+    }
+    .hero h2{
+        color: white;
+        font-size: 50px;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        padding-top: 150px;
+        text-align: center;
+
+    }
+    .hero p{
+        color: white;
+        font-size: 20px;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        text-align: center;
+        padding-top: 20px;
+    }
+    .btn{
+        display: inline-block;
+        padding: 10px 20px;
+        background-color: grey;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        margin-left: 45%;
+        font-size: 20px;
+        text-align: center;
+
+    }
+    .About-me{
+display: flex;
+flex-direction: column;
+align-items: center;
+
+    }
+.profile-pic{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin-top: 20px;
+    object-fit: cover;
+    border: 5px solid grey;
+
+}
+    .About-me h2{
+        font-size: 40px;
+        margin-top: 20px;
+        text-align: center;
+
+    }
+    .About-me p{
+        font-size: 20px;
+        margin: 20px;
+        text-align: center;
+        max-width: 800px;
+    }
+    .skills h3{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin: 20px;
+    }
+    .skills span{
+        background-color: grey;
+        color: white;
+        padding: 10px 15px;
+        border-radius: 5px;
+        font-size: 18px;
+    }
+    #contact h2{
+        text-align: center;
+        margin: 20px;
+        font-size: 20px;
+        padding-bottom: 20px;
+
+    }
+    #contact p{
+        text-align: center;
+        font-size: 18px;
+        margin: 0px;
+    }
+     form{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        margin-top: 20px;
+        font-size: 20px;
+    }
+    footer{
+        text-align: center;
+    }
